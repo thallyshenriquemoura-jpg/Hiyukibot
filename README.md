@@ -93,3 +93,4 @@ npm install --legacy-peer-deps
 ### 🌸 Créditos
 Criador: **MisheruModz**
 *Mantenha os créditos, a base foi feita com carinho para a comunidade!*
+# Hiyukibot
